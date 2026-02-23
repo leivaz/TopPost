@@ -1,0 +1,19 @@
+## 🎨 Guía de Personalización
+
+Si deseas ajustar el estilo visual para que coincida perfectamente con tu tema, puedes añadir estas reglas en tu **CSS Personalizado** (Apariencia > Personalizar):
+
+### Cambiar el color del Badge (Etiqueta)
+```css
+.g-badge {
+    background-color: #0073aa !important; /* Cambia el rojo por el color de tu marca */
+    border-radius: 0px; /* Si prefieres bordes rectos */
+}
+Solución de Problemas (Troubleshooting)
+¿No aparecen posts en el widget?
+El plugin requiere datos de visitas reales. Si acabas de instalarlo, navega por tu sitio en modo incógnito para empezar a generar registros en la base de datos.
+
+¿El contador no sube cuando yo entro?
+El código está diseñado para ignorar a los usuarios administradores (manage_options) para no contaminar las métricas de popularidad.
+
+¿Las imágenes se ven raras?
+El plugin utiliza object-fit: cover para evitar que las imágenes se estiren, adaptándose al contenedor de forma proporcional.
