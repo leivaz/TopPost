@@ -1,6 +1,3 @@
-Aquí tienes el contenido formateado específicamente para un archivo README.md de GitHub. He estructurado la información basándome en las funciones técnicas y el diseño que definiste en el código.
-
-Markdown
 # Top Posts Revista PRO 🚀
 
 **Top Posts Revista PRO** es un plugin ligero y potente para WordPress diseñado para mejorar el "engagement" y la navegación contextual. Muestra los artículos más populares de la categoría que el usuario está leyendo actualmente, utilizando un sistema de rastreo de visitas propio y un diseño moderno estilo magazine.
